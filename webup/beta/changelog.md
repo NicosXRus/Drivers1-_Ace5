@@ -1,9 +1,3 @@
-## 3.0.6.13
-- Fix hardcode Ace 5/6T (critical fix)
-- Fix Legacy, removed OverlayData
-
-- Sources Drivers updated from ColorOS CN 17.0.0.105
-- Updated structure module
-- Games in WebUI: Checkers, Chess, Snake
-- Unification of code with the module for OnePlus Ace 6T
-- Fixing hotinstall.sh
+## 3.0.12
+- New mounting mode - NakanoVFS! Faster, stealthier, more efficient! And all this at the kernel level! We use the EROFS image as in OverlayIMG, but it is better not to apply the overlay, but to redirect the paths. If you have your own modified files, upload them to the folder upperdir. Supports hotinstall without the need to reboot
+- We are abandoning Legacy Mode (aka Static Mode). In future versions it will be removed completely.
