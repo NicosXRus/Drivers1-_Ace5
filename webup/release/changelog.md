@@ -1,4 +1,4 @@
-## v3.1 new
+## v3.1
 
 ### NakanoVFS (New Mount Engine)
 - Added **NakanoVFS** (`02_vfs`) — a kernel-level VFS redirection mode (`nakanovfs.ko`, built for `6.1` / `6.12` kernels) that replaces legacy `03_overlaydata`.
