@@ -1,3 +1,16 @@
+# Update 3.1.1
+- Sources Drivers updated from ColorOS 17.0.1.200
+
+## Auto-Updates
+- **Background Update Daemon (`ace_updated`):** added an autonomous native Android daemon that checks the `release` channel every 6 hours and sends a one-time system notification (EN/RU) when a new version is available.
+- **WebUI Startup Check:** WebUI now checks for `release` updates on launch, showing an achievement-style toast notification (tap to open Updater) and a red badge dot on the Updater tab.
+
+## WebUI & Themes
+- **Material Design 3 Expressive:** updated mount paths list and mount mode selector to NoMount MD3 style (mode menu opens above the trigger button).
+- **ColorOS 17 (COUI):** refreshed COUI 17 styling and UI components.
+- **Theme Loading Indicator:** added a minimal loading spinner popup when applying heavy image/video themes.
+- **OxygenOS 15/16 Easter Egg:** larger multi-colored shapes, calmer pile physics without post-fall spin jitter, and a larger two-line thin *Never Settle* title.
+
 ## v3.1
 
 ### NakanoVFS (New Mount Engine)
@@ -7,7 +20,6 @@
 - Includes **Safe Mode** fallback (`module.prop`), `pstore` kernel panic detection, and orphaned loop cleanup.
 
 ### Drivers & Build
-- Updated ODM driver base from `17.0.0.105` to **17.0.1.200**.
 - Removed manual OS selection: auto-detects **OxygenOS** (`< 17`) and **ColorOS** (`17+`).
 - Main hero card displays the 3-part ODM version on `17+` (e.g. `17.0.1`, keeping `17` for `17.0.0.xxx`), while Updater displays the base `num` (`17`).
 - Unified runtime structure under `ext/`, added `uninstall.sh`, and modular build flags (`-modes`, `-webui`, `-banner`, `-theme`).
