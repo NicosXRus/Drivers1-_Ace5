@@ -1,3 +1,2 @@
-## 3.0.12
-- New mounting mode - NakanoVFS! Faster, stealthier, more efficient! And all this at the kernel level! We use the EROFS image as in OverlayIMG, but it is better not to apply the overlay, but to redirect the paths. If you have your own modified files, upload them to the folder upperdir. Supports hotinstall without the need to reboot
-- We are abandoning Legacy Mode (aka Static Mode). In future versions it will be removed completely.
+## 3.1.3
+- Updated NakanoVFS mount mode. True kernel functionality! Direct system calls and no middlemen. 

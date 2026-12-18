@@ -1,9 +1,9 @@
 {
-  "version": "3.0.12",
-  "versionCode": 30001200,
-  "zipUrl": "https://github.com/NicosXRus/Drivers1-_Ace5/releases/download/100_17/Ace5DV3_0_12-beta.zip",
+  "version": "3.1.3",
+  "versionCode": 30010300,
+  "zipUrl": "https://github.com/NicosXRus/Drivers1-_Ace5/releases/download/200_17/Ace5DV3_1_3-beta.zip",
   "changelog": "https://raw.githubusercontent.com/NicosXRus/Drivers1-_Ace5/refs/heads/main/webup/beta/changelog.md",
-  "image": "https://github.com/NicosXRus/Drivers1-_Ace5/blob/main/webup/release/coloros.webm",
+  "image": "https://github.com/NicosXRus/Drivers1-_Ace5/blob/main/webup/release/coloros.webp",
   "os": "ColorOS",
   "num": "17",
   "global": "0"
